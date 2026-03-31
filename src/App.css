@@ -1,0 +1,349 @@
+/* --- Thiết lập cơ bản (Reset & Fonts) --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* Font sạch sẽ, chuyên nghiệp */
+}
+
+body {
+  background-color: #f7fafc; /* Màu nền xám rất nhạt của Giao diện */
+  color: #2d3748;
+}
+
+/* Container chính cho toàn bộ app */
+.health-app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Giới hạn chiều rộng nội dung chính */
+.content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* --- HEADER --- */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Logo */
+.header-logo {
+  display: flex;
+  align-items: center;
+  color: #3182ce; /* Màu xanh của logo */
+}
+
+.logo-icon {
+  background-color: #3182ce;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Navigation */
+.header-nav {
+  display: flex;
+  gap: 30px; /* Khoảng cách giữa các item */
+}
+
+.header-nav a {
+  text-decoration: none;
+  color: #4a5568;
+  font-weight: 500;
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+.header-nav a:hover,
+.header-nav a.active {
+  background-color: #e2e8f0; /* Hiệu ứng hover cho active như trong hình */
+  color: #1a202c;
+}
+
+.icon {
+  font-size: 1.1em;
+}
+
+/* Sign Up Button */
+.header-auth {
+}
+
+.signup-btn {
+  background-color: #3182ce;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.signup-btn:hover {
+  background-color: #2b6cb0;
+}
+
+/* --- MAIN CONTENT --- */
+.main-content {
+  flex: 1; /* Đẩy footer xuống dưới cùng */
+  padding: 40px 0;
+}
+
+/* Hero & Search */
+.hero-section {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.hero-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #2c5282; /* Màu xanh đậm tiêu đề */
+  margin-bottom: 15px;
+}
+
+.hero-subtitle {
+  color: #718096;
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.search-bar {
+  max-width: 600px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 15px 15px 15px 50px;
+  border: 1px solid #e2e8f0;
+  border-radius: 25px; /* Bo tròn mạnh */
+  background-color: #f1f5f9; /* Màu nền thanh search */
+  font-size: 16px;
+  outline: none;
+}
+
+.search-icon {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #a0aec0;
+}
+
+/* Statistics Cards */
+.stats-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.stat-card {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Bóng mờ nhẹ */
+  transition: transform 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-icon {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.stat-number {
+  font-size: 28px;
+  font-weight: 800;
+  color: #2d3748;
+}
+
+.stat-text {
+  color: #718096;
+  font-size: 14px;
+}
+
+/* Màu riêng cho từng card theo icon */
+.stat-blue .stat-icon {
+  color: #3182ce;
+}
+.stat-cyan .stat-icon {
+  color: #38b2ac;
+}
+.stat-green .stat-icon {
+  color: #48bb78;
+}
+
+/* Doctor Section */
+.doctor-section {
+}
+
+.section-header {
+  display: flex;
+  align-items: baseline;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.doctor-count {
+  color: #718096;
+  font-size: 14px;
+}
+
+/* Grid Bác sĩ */
+.doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 bác sĩ trên một hàng */
+  gap: 25px;
+}
+
+.doctor-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden; /* Cắt ảnh bo tròn */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.2s;
+}
+
+.doctor-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.doctor-image {
+  height: 200px;
+  overflow: hidden;
+}
+
+.doctor-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Giữ tỷ lệ ảnh */
+}
+
+.doctor-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.doctor-specialty {
+  background-color: #ebf8ff;
+  color: #3182ce;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.doctor-name {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.doctor-qualification {
+  font-size: 14px;
+  color: #718096;
+  margin-bottom: 15px;
+}
+
+.book-btn {
+  background-color: transparent;
+  border: 1px solid #3182ce;
+  color: #3182ce;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.book-btn:hover {
+  background-color: #3182ce;
+  color: white;
+}
+
+/* --- FOOTER --- */
+.footer {
+  background-color: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  padding: 30px 0;
+  margin-top: auto;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+}
+
+/* Media Queries cho Mobile (Tùy chọn) */
+@media (max-width: 992px) {
+  .header {
+    padding: 15px 20px;
+  }
+  .header-nav {
+    gap: 10px;
+    font-size: 14px;
+  }
+  .stats-section {
+    grid-template-columns: 1fr;
+  }
+  .doctor-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .header-nav {
+    display: none;
+  } /* Ẩn nav trên mobile */
+  .doctor-grid {
+    grid-template-columns: 1fr;
+  }
+}
