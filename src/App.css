@@ -93,10 +93,6 @@ body {
   font-size: 1.1em;
 }
 
-/* Sign Up Button */
-.header-auth {
-}
-
 .signup-btn {
   background-color: #3182ce;
   color: white;
@@ -208,10 +204,6 @@ body {
 }
 .stat-green .stat-icon {
   color: #48bb78;
-}
-
-/* Doctor Section */
-.doctor-section {
 }
 
 .section-header {
@@ -346,4 +338,158 @@ body {
   .doctor-grid {
     grid-template-columns: 1fr;
   }
+}
+/* --- CSS chung cho các trang mới --- */
+.page-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #2c5282;
+  margin-bottom: 10px;
+}
+
+.page-subtitle {
+  color: #718096;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+/* --- TRANG LỊCH HẸN (APPOINTMENT) --- */
+.appointment-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* Form rộng hơn card thông tin */
+  gap: 40px;
+}
+
+.booking-form {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #f8fafc;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.submit-booking-btn {
+  background-color: #3182ce;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s;
+}
+
+.submit-booking-btn:hover {
+  background-color: #2b6cb0;
+}
+
+.booking-info-card {
+  background-color: #ebf8ff; /* Nền xanh nhạt */
+  color: #2c5282;
+  padding: 25px;
+  border-radius: 12px;
+  height: fit-content;
+}
+
+.booking-info-card h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.booking-info-card ul {
+  list-style-type: "👉 ";
+  padding-left: 15px;
+}
+
+.booking-info-card li {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+/* --- TRANG CHUYÊN KHOA (SPECIALTIES) --- */
+.specialties-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(300px, 1fr)
+  ); /* Tự động xuống hàng */
+  gap: 30px;
+}
+
+.specialty-card {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s;
+}
+
+.specialty-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.spec-icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.spec-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 10px;
+}
+
+.spec-desc {
+  color: #718096;
+  font-size: 14px;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.view-doctors-btn {
+  background-color: transparent;
+  border: 1px solid #3182ce;
+  color: #3182ce;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.view-doctors-btn:hover {
+  background-color: #3182ce;
+  color: white;
 }
